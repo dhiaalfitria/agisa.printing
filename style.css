@@ -1,0 +1,320 @@
+
+/* =================================
+   AGISA PRINTING - STYLE ADMIN
+   BLACK ORANGE RED THEME
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f4f4;
+    color: #222;
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 240px;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background: #171717;
+    color: white;
+    padding: 25px 15px;
+    overflow-y: auto;
+}
+
+.logo {
+    text-align: center;
+    font-size: 23px;
+    font-weight: bold;
+    color: #ff7900;
+    margin-bottom: 35px;
+}
+
+.sidebar button {
+    display: block;
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 10px;
+    border: none;
+    border-radius: 7px;
+    background: transparent;
+    color: white;
+    text-align: left;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.sidebar button:hover {
+    background: #ff7900;
+    padding-left: 20px;
+}
+
+.sidebar .logout {
+    margin-top: 30px;
+    background: #c62828;
+    text-align: center;
+}
+
+.sidebar .logout:hover {
+    background: #a31515;
+}
+
+/* KONTEN UTAMA */
+.main {
+    margin-left: 240px;
+    padding: 25px;
+}
+
+/* HEADER */
+.header {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 8px #00000010;
+}
+
+.header h2 {
+    font-size: 23px;
+}
+
+/* HALAMAN */
+.page {
+    display: block;
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* KARTU DASHBOARD */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.card {
+    background: white;
+    padding: 22px;
+    border-radius: 10px;
+    border-left: 5px solid #ff7900;
+    box-shadow: 0 2px 8px #00000010;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+}
+
+.card h3 {
+    font-size: 15px;
+    color: #666;
+    margin-bottom: 12px;
+}
+
+.card p {
+    font-size: 27px;
+    font-weight: bold;
+    color: #222;
+}
+
+/* PANEL */
+.panel {
+    background: white;
+    padding: 22px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 8px #00000010;
+    overflow-x: auto;
+}
+
+.panel h3 {
+    margin-bottom: 20px;
+    font-size: 18px;
+}
+
+/* TABEL */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 650px;
+}
+
+th {
+    background: #222;
+    color: white;
+    padding: 13px;
+    text-align: left;
+    font-size: 14px;
+}
+
+td {
+    padding: 12px;
+    border-bottom: 1px solid #eee;
+    font-size: 14px;
+}
+
+tr:hover td {
+    background: #fff5eb;
+}
+
+/* FORM */
+label {
+    display: block;
+    font-weight: bold;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    outline: none;
+    font-size: 14px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #ff7900;
+    box-shadow: 0 0 4px #ff790055;
+}
+
+/* TOMBOL UMUM */
+.btn {
+    background: #111111;
+    color: white;
+    border: 1px solid #333333;
+    border-radius: 8px;
+    padding: 9px 14px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn:hover {
+    background: #292929;
+}
+
+/* TOMBOL AKSI EMOJI */
+.tombol-aksi {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    flex-wrap: wrap;
+}
+
+.tombol-aksi .btn {
+    background: #000000 !important;
+    color: white;
+    border: 1px solid #444444;
+    border-radius: 8px;
+    width: 38px;
+    height: 38px;
+    padding: 0;
+    font-size: 18px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.tombol-aksi .btn:hover {
+    background: #292929 !important;
+    border-color: #ff7900;
+    transform: scale(1.08);
+}
+
+/* TOMBOL HAPUS */
+.tombol-aksi .btn-merah {
+    background: #000000 !important;
+    border: 1px solid #ff3333;
+}
+
+.tombol-aksi .btn-merah:hover {
+    background: #292929 !important;
+    border-color: #ff3333;
+}
+
+/* MODAL */
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: #0009;
+    z-index: 100;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+}
+
+.modal-content {
+    background: white;
+    width: 100%;
+    max-width: 500px;
+    padding: 25px;
+    border-radius: 10px;
+    max-height: 90vh;
+    overflow-y: auto;
+}
+
+.modal-content h2 {
+    margin-bottom: 20px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .sidebar {
+        width: 100%;
+        height: auto;
+        position: relative;
+    }
+
+    .sidebar button {
+        width: 48%;
+        display: inline-block;
+    }
+
+    .main {
+        margin-left: 0;
+        padding: 15px;
+    }
+
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .tombol-aksi {
+        gap: 5px;
+    }
+}
